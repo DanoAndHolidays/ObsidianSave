@@ -4,5 +4,6 @@
   "monospaceFontFamily": "",
   "textFontFamily": "",
   "cssTheme": "Blue Topaz",
-  "baseFontSize": 16
+  "baseFontSize": 16,
+  "showRibbon": true
 }

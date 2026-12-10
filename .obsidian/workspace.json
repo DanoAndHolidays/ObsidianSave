@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "后端/Database/MySQL/01 基础/07 Constraints 约束.md",
+                "file": "软件/Learn DDD/未命名.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "07 Constraints 约束"
+              "title": "未命名"
             }
           }
         ]
@@ -41,7 +41,9 @@
               "type": "file-explorer",
               "state": {
                 "sortOrder": "alphabetical",
-                "autoReveal": false
+                "autoReveal": false,
+                "showSearch": false,
+                "searchQuery": ""
               },
               "icon": "lucide-folder-closed",
               "title": "文件列表"
@@ -78,7 +80,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 389.5
+    "width": 282.3515625
   },
   "right": {
     "id": "141ae94ee7b6a608",
@@ -94,13 +96,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "后端/Database/MySQL/01 基础/07 Constraints 约束.md",
+                "file": "软件/Learn DDD/未命名.md",
                 "followCursor": true,
                 "showSearch": true,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "07 Constraints 约束 的大纲"
+              "title": "大纲"
             }
           },
           {
@@ -158,6 +160,7 @@
   },
   "left-ribbon": {
     "hiddenItems": {
+      "bases:新建数据库": false,
       "switcher:打开快速切换": false,
       "graph:查看关系图谱": false,
       "canvas:新建白板": false,
@@ -169,6 +172,26 @@
   },
   "active": "d93bae6e00ebc6e8",
   "lastOpenFiles": [
+    "软件/Learn DDD/战略设计/未命名.md",
+    "软件/Learn DDD/未命名.md",
+    "Agent/Hello Agents/04 经典范式.md",
+    "Agent/Hello Agents/06 框架开发.md",
+    "软件/Learn DDD/战略设计/第04章-整合限界上下文.md",
+    "软件/Learn DDD/战略设计/第03章-管理领域的复杂性.md",
+    "软件/Learn DDD/战略设计/第02章-发现领域知识.md",
+    "软件/Learn DDD/战略设计/第01章-分析业务领域.md",
+    "软件/何为架构思维.md",
+    "软件/MarkDown.md",
+    "软件/设计模式.md",
+    "Learn DDD/前四章总结/第04章-整合限界上下文.md",
+    "Learn DDD/前四章总结/第03章-管理领域的复杂性.md",
+    "Learn DDD/前四章总结/第02章-发现领域知识.md",
+    "Learn DDD/前四章总结/第01章-分析业务领域.md",
+    "Learn DDD/第01章-分析业务领域.md",
+    "Learn DDD/第01章-分析业务领域-试读与笔记.md",
+    "Learn DDD/前四章总结",
+    "Learn DDD",
+    "软件/Learn DDD",
     "前端/基础&面试/代码/数据结构与算法/LeetCode/322 零钱兑换⌚️💡.md",
     "前端/基础&面试/三件套/CSS/02 布局与响应式/Responsive 响应式/Media Queries.md",
     "前端/基础&面试/代码/数据结构与算法/LeetCode/CodeTop Top55.md",
@@ -178,24 +201,7 @@
     "前端/基础&面试/三件套/CSS/01 CSS 核心/Inheritance 继承.md",
     "后端/Database/表选项.md",
     "前端/基础&面试/三件套/CSS/02 布局与响应式/Overflow 溢出.md",
-    "前端/基础&面试/八股&三件套/CSS/1 溢出的内容.md",
-    "前端/基础&面试/三件套/CSS/01 CSS 核心/属性值计算过程.md",
-    "前端/基础&面试/三件套/CSS/02 布局与响应式/Flex 与 Grid/order.md",
-    "前端/基础&面试/三件套/CSS/01 CSS 核心/Cascade 层叠.md",
     "attachments/Pasted image 20261019232644.png",
-    "前端/基础&面试/三件套/CSS/04 工程化/调试/1 调试 CSS.md",
-    "前端/基础&面试/八股&三件套/CSS/1 基础样式/8 图像、媒体与表单/1 图像、媒体和表单元素.md",
-    "前端/基础&面试/八股&三件套/CSS/1 基础样式/5 调整大小/1 在 CSS 中调整大小.md",
-    "前端/基础&面试/八股&三件套/CSS/1 基础样式/4 层叠、优先级与继承/💡1 层叠、优先级与继承.md",
-    "前端/基础&面试/三件套/CSS/04 工程化/CSS 的阻塞行为.md",
-    "前端/基础&面试/八股&三件套/CSS/CSS 八股.md",
-    "前端/基础&面试/三件套/CSS/04 工程化/FOUC 无样式内容闪烁.md",
-    "前端/基础&面试/三件套/CSS/03 视觉与交互/Typography 排版/02 Line Height & Line Box.md",
-    "前端/基础&面试/三件套/CSS/03 视觉与交互/Typography 排版/03 行内元素对齐.md",
-    "前端/基础&面试/三件套/CSS/03 视觉与交互/Typography 排版/04 文本布局.md",
-    "前端/基础&面试/三件套/CSS/03 视觉与交互/Typography 排版/05 文字排版.md",
-    "前端/基础&面试/三件套/CSS/03 视觉与交互/隐藏页面元素.md",
-    "后端/SpringBoot/基础/11 登录校验与密码加密.md",
     "attachments/Pasted image 20261019225237.png",
     "前端/基础&面试/三件套/CSS/02 布局与响应式/常见布局",
     "attachments/Pasted image 20261019220410.png",
@@ -211,9 +217,6 @@
     "前端/基础&面试/三件套/CSS/04 工程化",
     "前端/基础&面试/八股&三件套/样式/CSS/01 CSS 核心/Rendering & Performance",
     "前端/基础&面试/三件套/CSS/03 视觉与交互/Transform & Transition & Animation",
-    "前端/基础&面试/三件套/CSS/03 视觉与交互/Visual Styling",
-    "Agent/Harness",
-    "Agent/Prompt",
-    "Agent/RAG"
+    "前端/基础&面试/三件套/CSS/03 视觉与交互/Visual Styling"
   ]
 }
