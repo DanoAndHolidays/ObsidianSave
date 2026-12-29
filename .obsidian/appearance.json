@@ -5,5 +5,8 @@
   "textFontFamily": "",
   "cssTheme": "Blue Topaz",
   "baseFontSize": 16,
-  "showRibbon": true
+  "showRibbon": true,
+  "enabledCssSnippets": [
+    "note-emphasis"
+  ]
 }

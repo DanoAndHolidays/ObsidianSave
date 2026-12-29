@@ -1,0 +1,30 @@
+/* 高亮用黄底，粗体沿用所在段落的字色。 */
+.theme-light {
+  --note-mark-bg: #ffe36b;
+  --note-mark-text: #261d08;
+}
+
+.theme-dark {
+  --note-mark-bg: #765410;
+  --note-mark-text: #fff9df;
+}
+
+.markdown-rendered strong,
+.markdown-source-view .cm-strong:not(.cm-formatting) {
+  --accent-strong: currentColor;
+  color: inherit;
+  font-weight: 700;
+}
+
+/* Blue Topaz 会给叠加的高亮和粗体另设绿底、普通字重。
+   两种嵌套顺序都沿用高亮的字色，同时保留粗体。 */
+.markdown-rendered mark:not(:has(> del)),
+.markdown-source-view .cm-highlight:not(.cm-strikethrough, .cm-inline-code) {
+  --accent-strong: var(--note-mark-text);
+  --text-highlight-bg: var(--note-mark-bg);
+  --bg-color-highlight-2: var(--note-mark-bg);
+  --color-highlight-2: var(--note-mark-text);
+  --font-weight-highlight-2: 700;
+  background-color: var(--note-mark-bg) !important;
+  color: var(--note-mark-text);
+}
