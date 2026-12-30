@@ -1,4 +1,4 @@
-# ⌚️如何接入Mcp
+# ⌚️如何接入 MCP
 > Last Format Time：9/16/2026 19:24:50
 
 MCP（Model Context Protocol）可以理解为：给 AI / Agent 使用的一套标准化接口协议。传统 Web：
